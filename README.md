@@ -22,36 +22,57 @@ document set, a codebase.
 > read idiom are in
 > [`references/README.md`](.claude/skills/judge-composition/references/README.md).
 >
-> The originating record is also public, at
-> [OpenCnid/trellis](https://github.com/OpenCnid/trellis) under
-> `docs/product/epistemic-support/`. **That repository is canonical**; the
-> mirrors here are derived, and on any drift the source wins and the mirror is
-> regenerated.
-
-> [!WARNING]
-> **One gap the mirrors do not close.** The composition schema selects qualified
-> parameters from four registries — Emotional, Logical, Sensorial, Ethical — and
-> **no enumeration of those registries ships anywhere in this repository.**
-> Across all thirteen mirrored records, exactly two concrete parameter names
-> appear (`logical.falsification/cited` and `logical.falsification/independent`),
-> both as illustrations rather than as a listing.
+> **This repository is canonical** for the skill and for the mirrored records.
 >
-> So a reader can now check every rule the skill cites by number, and still
-> cannot fill the schema's `select:` field from these bytes. The honest move when
-> you hit that is the one the skill itself would prescribe: compose the seats
-> from the four invariant roles, state that the panel is uncomposed against the
-> registries, and **do not invent parameter names to fill a field you cannot
-> check.**
+> *Corrected 2026-08-01.* An earlier version of this README said the originating
+> repository was canonical, that the mirrors here were derived, and that on any
+> drift the source won and the mirror was regenerated. **That is now inverted.**
+> The originating repository is deprecated and will be archived or deleted; an
+> authority that is scheduled to stop existing cannot settle a reading, and a
+> mirror that defers to it would lose its warrant the day it went away.
+>
+> The mirrors were verified byte-for-byte against that repository at the pinned
+> commit before the inversion was made, so what is canonical here is exactly what
+> was canonical there — the authority moved, the bytes did not. The originating
+> repository keeps the credit as provenance and holds no authority over these
+> records.
+
+> [!NOTE]
+> **The registries gap — narrowed and explained, 2026-08-01.**
+>
+> An earlier version of this README warned that the composition schema selects
+> qualified parameters from four registries and that **no enumeration ships
+> anywhere in this repository**, with exactly two concrete parameter names
+> appearing across the thirteen mirrored records. **That count was correct** and
+> still is; what was missing was the reason and the remainder.
+>
+> The originating repository was searched before it went away. **No enumeration
+> was ever written there either** — and its own audit records why: the four plane
+> names are "a prefix convention inside an unvalidated string," never extracted,
+> compared, or gated on. So this was never a gap in the mirroring; it is a gap in
+> the design, and it was already recorded upstream as an open decision.
+>
+> What *did* exist is now preserved: a fourteen-parameter, role-partitioned
+> working set with each drawback class mapped to the parameter that licenses it,
+> recovered from the reference implementation and mirrored byte-for-byte. See
+> [`references/registry-parameters.md`](.claude/skills/judge-composition/references/registry-parameters.md).
+>
+> **The prescription is unchanged**, because a working set is not a registry:
+> compose the seats from the four invariant roles, reuse the exact strings where
+> one genuinely fits, state plainly when you coin a new one, and **do not treat
+> the four plane names as gates** — nothing ever validated them.
 
 An earlier version of this repository shipped the skill with those citations
 unresolvable and said so. They resolve now, and the caveat has been replaced
-rather than quietly deleted — the fix was upstream all along, in a Trellis commit
-titled *"Skills carry the records they cite."*
+rather than quietly deleted — the pattern came from an upstream commit titled
+*"Skills carry the records they cite."*
 
 The house-internal README that originally shipped beside the skill is preserved
-at [`docs/origin-readme.md`](docs/origin-readme.md). Its relative links point
-into the Trellis tree and do not resolve from here; the records they name are the
-same ones mirrored in `references/`.
+at [`docs/origin-readme.md`](docs/origin-readme.md). **Its relative links point
+into the originating repository's tree and resolve from nowhere** — that
+repository is deprecated, so treat those links as a historical record of where
+the records sat, not as addresses to follow. The records they name are the same
+ones mirrored in `references/`, which is where to read them.
 
 ## The four roles are invariant. The judges are not.
 
