@@ -3,25 +3,40 @@
 *Compose the panel for the question in front of you. There is no default cast.*
 
 [![license](https://img.shields.io/badge/license-CC_BY_4.0-3b7ddd)](LICENSE.md)
-![citations](https://img.shields.io/badge/unresolvable_citations-10-d97757)
+![records](https://img.shields.io/badge/cited_records_mirrored-13-2ea44f)
+![source](https://img.shields.io/badge/source_record-public-58a6ff)
 
 A Claude Code skill for adjudicating a promotion candidate — a belief, a claim, a
 record entry, an artifact — against novel content: a REPL state, a corpus, a
 document set, a codebase.
 
-> [!IMPORTANT]
-> **Read this before relying on the skill.** `SKILL.md` cites a non-public design
-> record roughly ten times, by section and by rule number. **Those citations do
-> not resolve for anyone outside the originating repository.** The skill is
-> published here as-is, unredacted, because the operational method is useful on
-> its own — but where it says "rule 4" or points at a game record, an outside
-> reader cannot check it, and should treat the surrounding claim as asserted
-> rather than sourced. A redaction pass that restates the load-bearing substance
-> portably is planned and has not been done.
+> [!NOTE]
+> **Every record this skill cites travels with it.** `SKILL.md` cites a design
+> record by section and by rule number roughly a dozen times. All thirteen of
+> those records are mirrored byte-for-byte in
+> [`.claude/skills/judge-composition/references/`](.claude/skills/judge-composition/references/),
+> so a rule cited by number resolves with nothing else installed.
 >
-> The house-internal README that shipped with the skill is preserved verbatim at
-> [`docs/origin-readme.md`](docs/origin-readme.md); its links are dead here by
-> the same token.
+> **Read by the section a citation names, not whole.** The mirrors run to ~347 KB
+> together, and §6 is a section rather than a file. Provenance, hashes and the
+> read idiom are in
+> [`references/README.md`](.claude/skills/judge-composition/references/README.md).
+>
+> The originating record is also public, at
+> [OpenCnid/trellis](https://github.com/OpenCnid/trellis) under
+> `docs/product/epistemic-support/`. **That repository is canonical**; the
+> mirrors here are derived, and on any drift the source wins and the mirror is
+> regenerated.
+
+An earlier version of this repository shipped the skill with those citations
+unresolvable and said so. They resolve now, and the caveat has been replaced
+rather than quietly deleted — the fix was upstream all along, in a Trellis commit
+titled *"Skills carry the records they cite."*
+
+The house-internal README that originally shipped beside the skill is preserved
+at [`docs/origin-readme.md`](docs/origin-readme.md). Its relative links point
+into the Trellis tree and do not resolve from here; the records they name are the
+same ones mirrored in `references/`.
 
 ## The four roles are invariant. The judges are not.
 
