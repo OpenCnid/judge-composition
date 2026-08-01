@@ -74,7 +74,7 @@ the self-invested-claimant case this hardens against.
 
 ```bash
 git clone https://github.com/OpenCnid/judge-composition.git
-cp -r judge-composition ~/.claude/skills/judge-composition
+cp -r judge-composition/.claude/skills/judge-composition ~/.claude/skills/
 ```
 
 Or install it with the rest of the stack:
