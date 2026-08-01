@@ -5,13 +5,11 @@ description: Compose an adaptable four-role judge panel (grounding, coherence, c
 
 # Judge Composition
 
-> The claim is the user's. The rigor belongs to the instruments. They must never occupy the same bytes.
+## Ground
 
-## Provenance and ground
+**This repository is canonical for this skill and for the records mirrored in [`references/`](references/)**, which ship byte-for-byte so a rule cited by number resolves without reaching anywhere else. Read by the section a citation names: the mirrors run to 347 KB, and §6 is a section, not a file. `JUDGE_COMPOSITION_GAME.md` §6's twenty rules are cited by number, never restated — a paraphrased copy is drift.
 
-Distilled July 17–18, 2026 from the judge-composition game (owner: Cnid — Matthew Murphy, with Claude), reconciled July 21. `JUDGE_COMPOSITION_GAME.md` §6's twenty rules are cited by number, never restated — a paraphrased copy is drift.
-
-**This repository is canonical for this skill and for the records mirrored in [`references/`](references/)**, which ship byte-for-byte so a rule cited by number resolves without reaching anywhere else. Read by the section a citation names; the mirrors run to 347 KB and §6 is a section, not a file. *Corrected 2026-08-01: an earlier version made the now-deprecated originating repository the authority that won on divergence.* That correction in full, with the distillation, the hashes, the read idiom, and the adopted thesis and its standing falsifier: [`references/thesis-and-provenance.md`](references/thesis-and-provenance.md), [`references/README.md`](references/README.md).
+Distillation, reconciliation, the adopted thesis and its standing falsifier, and the 2026-08-01 correction that inverted an earlier authority claim: [`references/thesis-and-provenance.md`](references/thesis-and-provenance.md), [`references/README.md`](references/README.md).
 
 ## The invariant skeleton — the blindness structure, not a cast
 
@@ -94,9 +92,7 @@ Pre-register expected verdicts **before** the run, in a timestamped place the pr
 
 Impartiality comes from the judges' isolated clean contexts, not from your prompting. Each judge runs as an isolated sub-agent receiving exactly: an identity preamble, its definition, the evidence its input allowlist permits, and the output schema. Nothing else — not the claimant's identity (authorship is never a parameter — partitioned out by address where the substrate has one, masked in the evidence where it does not), not the other judges, not the composer's expectations, not the purpose of the exercise. **Definitions carry all rigor; task text carries none** — no highlighted questions, no named drawback classes, no embedded expectations.
 
-**The seat's ground block carries relevant context only.** What a cold-started seat needs in order to look is ground — `{Authorship_And_Provenance_Of_The_Bundle}`, `{Addresses_And_Where_To_Read}`, `{What_Counts_As_Evidence_Here}`. What the composer believes it will find is not, and contaminates even when true — most of all when true, since a seat handed a true expectation returns it and the record cannot separate that from a verdict. One question sorts them: *does this let the seat look, or does it tell the seat what looking will turn up?* **The probe the composer already ran falls on the second side** — failure mode 2's channel moving once more, since withholding the prediction bytes still hands over the method that carries the same content. A held expectation has one destination and it is not a prompt: the un-tool, which ends the tool call and addresses the collaborator instead (`AMBIENT.md` rule 21(a); `spark-steering` § *Ask first — the un-tool*).
-
-*(A ceremony that handed one seat the exact probe behind its own pre-registered finding had the run's independence ruled **unestablishable** — separate pre-registration, clean contexts and an audit seat were all in place, and none of them discharged it; the ground blocks did. The case in full: [`references/substrate-and-cases.md`](references/substrate-and-cases.md).)*
+**The seat's ground block carries relevant context only.** What a cold-started seat needs in order to look is ground — `{Authorship_And_Provenance_Of_The_Bundle}`, `{Addresses_And_Where_To_Read}`, `{What_Counts_As_Evidence_Here}`. What the composer believes it will find is not, and contaminates even when true — most of all when true, since a seat handed a true expectation returns it and the record cannot separate that from a verdict. One question sorts them: *does this let the seat look, or does it tell the seat what looking will turn up?* **The probe the composer already ran falls on the second side** — failure mode 2's channel moving once more, since withholding the prediction bytes still hands over the method that carries the same content. A held expectation has one destination and it is not a prompt: the un-tool, which ends the tool call and addresses the collaborator instead (`AMBIENT.md` rule 21(a); `spark-steering` § *Ask first — the un-tool*). The run that established this, where pre-registration, clean contexts and an audit seat were all in place and none of them discharged it: [`references/substrate-and-cases.md`](references/substrate-and-cases.md).
 
 Output schema per item:
 
@@ -133,7 +129,7 @@ Compose by the gates: registered judges only; a J4-role verdict in composition i
 
 A ratified standing model reframes this protocol without changing its vocabulary: the verdict enum is the sign of a signed delta on one ternary standing axis, the panel emits signed findings while **the user gates whether standing moves**, and merit-refuse is superseded in principle by user-gated ratification. Ratified as principle, builds nothing — the enum tokens and the Step-7 grammar stand until a separately gated build changes them. Full statement: [`references/standing-model-reframing.md`](references/standing-model-reframing.md).
 
-## Failure modes the game actually caught (watch for these in yourself)
+## Failure modes — watch for these in yourself
 
 Seven, each bought by a real run. **Filing inflation** — "adding rigor" to the user's claim before judging it; the most damaging, because it bills the claimant for the composer's words and feels like service while you do it. **Steering** — expectation content in task text, or relocated into annotation phrasing after task text is cleaned; the channel moves, so audit for the content, not the location. **Tautological calibration** — counting the consequences of your own gates as forecasts. **Designed silence read as neutrality.** **The friendlier vector** — after a harshness correction, residuals flipping uniformly claimant-favorable; bias is conserved under correction unless the correction is itself audited. **The unauditable layer** — evidence-universe curation is invisible from inside the panel, and that seat belongs to humans. **The salience leak** — the candidate made conspicuous by rarity, vocabulary, or ordering once the direct channel is closed.
 
@@ -141,4 +137,4 @@ Each in full, with the run that caught it: [`references/failure-modes.md`](refer
 
 ## Range
 
-The same skeleton composed water-chemistry, comedy, and methodology judges in consecutive hands, with no judge, taxonomy, or anchor carried between them. That is the design working. When the context surprises you, compose new judges into the seats — never carry a prior hand's cast.
+The same skeleton composed water-chemistry, comedy, and methodology judges in consecutive hands, with no judge, taxonomy, or anchor carried between them. When the context surprises you, compose new judges into the seats — never carry a prior hand's cast.
