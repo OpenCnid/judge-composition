@@ -28,6 +28,21 @@ document set, a codebase.
 > mirrors here are derived, and on any drift the source wins and the mirror is
 > regenerated.
 
+> [!WARNING]
+> **One gap the mirrors do not close.** The composition schema selects qualified
+> parameters from four registries — Emotional, Logical, Sensorial, Ethical — and
+> **no enumeration of those registries ships anywhere in this repository.**
+> Across all thirteen mirrored records, exactly two concrete parameter names
+> appear (`logical.falsification/cited` and `logical.falsification/independent`),
+> both as illustrations rather than as a listing.
+>
+> So a reader can now check every rule the skill cites by number, and still
+> cannot fill the schema's `select:` field from these bytes. The honest move when
+> you hit that is the one the skill itself would prescribe: compose the seats
+> from the four invariant roles, state that the panel is uncomposed against the
+> registries, and **do not invent parameter names to fill a field you cannot
+> check.**
+
 An earlier version of this repository shipped the skill with those citations
 unresolvable and said so. They resolve now, and the caveat has been replaced
 rather than quietly deleted — the fix was upstream all along, in a Trellis commit
