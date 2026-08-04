@@ -125,8 +125,31 @@ the self-invested-claimant case this hardens against.
 
 ```bash
 git clone https://github.com/OpenCnid/judge-composition.git
+mkdir -p ~/.claude/skills
 cp -r judge-composition/.claude/skills/judge-composition ~/.claude/skills/
 ```
+
+On Windows, in PowerShell:
+
+```powershell
+git clone https://github.com/OpenCnid/judge-composition.git
+New-Item -ItemType Directory -Force ~/.claude/skills
+Copy-Item -Recurse -Force judge-composition/.claude/skills/judge-composition ~/.claude/skills/
+```
+
+> [!WARNING]
+> **The directory-creating line is load-bearing. Do not drop it as noise.** If
+> `~/.claude` exists but `~/.claude/skills/` does not — the state of anyone who
+> has never installed a skill — `cp` reads the trailing path as a *rename
+> target*. You get `~/.claude/skills/SKILL.md` and a bare
+> `~/.claude/skills/references/` with no `judge-composition/` directory between
+> them. The skill never loads, and nothing says why: exit code 0, no output, no
+> error. `Copy-Item` fails the same way, and its `-Force` is what keeps a second
+> run — the upgrade path — from erroring outright with *an item with the
+> specified name already exists*.
+
+If `CLAUDE_CONFIG_DIR` is set it replaces `~/.claude`, so install into
+`$CLAUDE_CONFIG_DIR/skills` rather than `~/.claude/skills`.
 
 Or install it with the rest of the stack:
 [OpenCnid/dovetail](https://github.com/OpenCnid/dovetail).
