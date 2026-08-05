@@ -1,9 +1,10 @@
 # Failure modes the game actually caught (watch for these in yourself)
 
-Moved here from `SKILL.md` on 2026-08-01. The body carries the seven names as a
-watch-list; this file carries each one's full statement. Nothing was cut — the
-sections sat past the ~19,900-character surviving prefix, so in any compacted
-session they were already gone. `references/` is never truncated.
+Moved here from `SKILL.md` on 2026-08-01, with an eighth added 2026-08-04 on the
+same grounds. The body carries the names as a watch-list; this file carries each
+one's full statement. Nothing was cut — the sections sat past the
+~19,900-character surviving prefix, so in any compacted session they were already
+gone. `references/` is never truncated.
 
 1. **Filing inflation** — "adding rigor" to the user's claim before judging it.
    The single most damaging failure: it bills the claimant for the composer's
@@ -30,6 +31,25 @@ session they were already gone. `references/` is never truncated.
    unusual vocabulary, or recency-ordering in the characterization. Same shape as
    the friendlier vector — the audit reads the characterization as a first-class
    target, watching the vector, not only the magnitude.
+8. **The censored dimension** — a seat reports that one of its drawback classes
+   could not fire, worded so every candidate satisfies it on a technicality, and
+   the composer logs a wording error and moves on. In the run that bought this,
+   the censored cases fell entirely in one arm and the composer held the arm key
+   throughout. **A dead class is not a gap in coverage — it is a filter, and
+   filters have direction.** A class that did not fire is a live finding:
+   - **Map what it censored onto whatever you are comparing.** You usually hold
+     the mapping; not looking is a choice.
+   - **Ask whether it *could* not fire, or merely did not.** A class no candidate
+     triggered is data. A class no candidate *could* trigger is a broken
+     instrument whose silence is evidence of nothing.
+   - **Re-word and re-run rather than annotate.** Disclosure changes who is
+     responsible, not what the number means.
+   - **Treat a seat's `Uncovered` block as primary output** — real defects a seat
+     had no class for outrank the verdicts they accompany.
+
+   The parts of your instrument that did not move are where the result was
+   decided. Audit silence with the same weight as findings. This is the only one
+   of the eight where the composer held the evidence to catch it and did not look.
 
 ## Range
 
