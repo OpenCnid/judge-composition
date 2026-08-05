@@ -131,7 +131,7 @@ were gone. `references/` is never truncated.
 
 ### A fourteenth mirror lives outside this directory
 
-[`docs/origin-readme.md`](../../../../docs/origin-readme.md) is also a
+[`docs/origin-readme.md`](../../../docs/origin-readme.md) is also a
 byte-for-byte mirror — of `.claude/skills/judge-composition/README.md` at
 `65fdb1f`, blob `573dc53f4f97c539b8aa76b94978c02fef940efe`, verified the same
 way. It shipped with the first publish of this repository and went unrecorded
@@ -140,7 +140,7 @@ here until 2026-08-01.
 It is listed now because an unregistered mirror is the worst of both kinds: it
 carries byte-identity that nobody knows to preserve, and it reads as this
 repository's own prose when it is not. **It is a historical artifact, and two
-things in it are superseded** — see [`docs/README.md`](../../../../docs/README.md),
+things in it are superseded** — see [`docs/README.md`](../../../docs/README.md),
 which states the correction without touching the mirrored bytes.
 
 ## Verifying a mirror

@@ -1,0 +1,12 @@
+{
+  "name": "judge-composition",
+  "description": "Compose an adaptable four-role judge panel (grounding, coherence, corroboration, audit) to evaluate a candidate for promotion — a belief, claim, record entry, or artifact — against novel or arbitrary content such as a REPL state, corpus, document set, or codebase.",
+  "version": "0.1.0",
+  "author": {
+    "name": "OpenCnid Labs",
+    "url": "https://github.com/OpenCnid"
+  },
+  "homepage": "https://github.com/OpenCnid/judge-composition",
+  "repository": "https://github.com/OpenCnid/judge-composition",
+  "license": "CC-BY-4.0"
+}
