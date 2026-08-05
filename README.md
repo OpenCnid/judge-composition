@@ -14,13 +14,13 @@ document set, a codebase.
 > **Every record this skill cites travels with it.** `SKILL.md` cites a design
 > record by section and by rule number roughly a dozen times. All thirteen of
 > those records are mirrored byte-for-byte in
-> [`.claude/skills/judge-composition/references/`](.claude/skills/judge-composition/references/),
+> [`skills/judge-composition/references/`](skills/judge-composition/references/),
 > so a rule cited by number resolves with nothing else installed.
 >
 > **Read by the section a citation names, not whole.** The mirrors run to ~347 KB
 > together, and §6 is a section rather than a file. Provenance, hashes and the
 > read idiom are in
-> [`references/README.md`](.claude/skills/judge-composition/references/README.md).
+> [`references/README.md`](skills/judge-composition/references/README.md).
 >
 > **This repository is canonical** for the skill and for the mirrored records.
 >
@@ -55,7 +55,7 @@ document set, a codebase.
 > What *did* exist is now preserved: a fourteen-parameter, role-partitioned
 > working set with each drawback class mapped to the parameter that licenses it,
 > recovered from the reference implementation and mirrored byte-for-byte. See
-> [`references/registry-parameters.md`](.claude/skills/judge-composition/references/registry-parameters.md).
+> [`references/registry-parameters.md`](skills/judge-composition/references/registry-parameters.md).
 >
 > **The prescription is unchanged**, because a working set is not a registry:
 > compose the seats from the four invariant roles, reuse the exact strings where
@@ -126,7 +126,7 @@ the self-invested-claimant case this hardens against.
 ```bash
 git clone https://github.com/OpenCnid/judge-composition.git
 mkdir -p ~/.claude/skills
-cp -r judge-composition/.claude/skills/judge-composition ~/.claude/skills/
+cp -r judge-composition/skills/judge-composition ~/.claude/skills/
 ```
 
 On Windows, in PowerShell:
@@ -134,7 +134,7 @@ On Windows, in PowerShell:
 ```powershell
 git clone https://github.com/OpenCnid/judge-composition.git
 New-Item -ItemType Directory -Force ~/.claude/skills
-Copy-Item -Recurse -Force judge-composition/.claude/skills/judge-composition ~/.claude/skills/
+Copy-Item -Recurse -Force judge-composition/skills/judge-composition ~/.claude/skills/
 ```
 
 > [!WARNING]
